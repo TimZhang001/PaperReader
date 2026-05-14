@@ -1,0 +1,61 @@
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local config
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# MediaPipe and demo-generated artifacts
+experiments/mediapipe_pose/models/
+*.task
+*.jsonl
+*_pose.jpg
+*_pose.jpeg
+*_pose.png
+*_pose.mp4
+
+# Large or local outputs
+outputs/
+tmp/
+temp/
+results/*
+!results/README.md
+!results/figures/
+!results/logs/
+results/figures/*
+results/logs/*
+
+# Datasets should be documented, not committed by default
+datasets/raw/*
+datasets/processed/*
+datasets/annotations/*
+
+# External repositories are cloned locally and documented here
+external-repos/*
+!external-repos/README.md
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Agent-local workspace metadata
+.agents/
+.codex/
+*.pdf
